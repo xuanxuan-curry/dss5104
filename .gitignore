@@ -1,0 +1,13 @@
+.deps/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+outputs/smoke/
+pdf_pages/
+figures/
+anaconda_projects/
+airports.csv
+question.pdf
+reports/tox21_report_verify.pdf
+reports/code_overview_submission_verify.pdf
